@@ -11,3 +11,8 @@ node_modules
 Frontend.zip
 .env
 .env.production
+know
+Backend/knowledge_base/
+*.pth
+*.pt
+Backend/data/chroma/

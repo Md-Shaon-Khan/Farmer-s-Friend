@@ -1,0 +1,158 @@
+{
+  "blast": {
+    "file": "blast.md",
+    "aliases": [
+      "ব্লাস্ট",
+      "blast"
+    ]
+  },
+  "brown_spot": {
+    "file": "brown_spot.md",
+    "aliases": [
+      "বাদামি দাগ",
+      "বাদামী দাগ",
+      "brown spot",
+      "ব্রাউন স্পট"
+    ]
+  },
+  "narrow_brown_spot": {
+    "file": "narrow_brown_spot.md",
+    "aliases": [
+      "সরু বাদামি দাগ",
+      "সরু বাদামী দাগ",
+      "narrow brown"
+    ]
+  },
+  "sheath_blight": {
+    "file": "sheath_blight.md",
+    "aliases": [
+      "খোলপোড়া",
+      "sheath blight",
+      "শিথ ব্লাইট"
+    ]
+  },
+  "bacterial_leaf_blight": {
+    "file": "bacterial_leaf_blight.md",
+    "aliases": [
+      "পাতাপোড়া",
+      "bacterial leaf blight",
+      "bacterial blight",
+      "BLB",
+      "ব্যাকটেরিয়াল লিফ ব্লাইট",
+      "ব্যাকটেরিয়াল ব্লাইট"
+    ]
+  },
+  "tungro": {
+    "file": "tungro.md",
+    "aliases": [
+      "টুংরো",
+      "tungro"
+    ]
+  },
+  "normal": {
+    "file": "normal.md",
+    "aliases": []
+  },
+  "other": {
+    "file": "other.md",
+    "aliases": []
+  },
+  "bacterial_leaf_streak": {
+    "file": "bacterial_leaf_streak.md",
+    "aliases": [
+      "লালচে রেখা",
+      "leaf streak"
+    ]
+  },
+  "bacterial_panicle_blight": {
+    "file": "bacterial_panicle_blight.md",
+    "aliases": [
+      "শীষ ধসা",
+      "দানা পচা",
+      "panicle blight"
+    ]
+  },
+  "downy_mildew": {
+    "file": "downy_mildew.md",
+    "aliases": [
+      "ডাউনি মিলডিউ",
+      "downy mildew"
+    ]
+  },
+  "false_smut": {
+    "file": "false_smut.md",
+    "aliases": [
+      "লক্ষ্মীর গু",
+      "লক্ষীর গু",
+      "ভুষো",
+      "false smut"
+    ]
+  },
+  "leaf_scald": {
+    "file": "leaf_scald.md",
+    "aliases": [
+      "পাতা ফোস্কা",
+      "leaf scald"
+    ]
+  },
+  "leaf_smut": {
+    "file": "leaf_smut.md",
+    "aliases": [
+      "পাতার স্মাট",
+      "leaf smut"
+    ]
+  },
+  "bakanae": {
+    "file": "extra/bakanae.md",
+    "aliases": [
+      "বাকানি",
+      "গোড়া পচা",
+      "bakanae",
+      "foot rot"
+    ]
+  },
+  "sheath_rot": {
+    "file": "extra/sheath_rot.md",
+    "aliases": [
+      "খোলপচা",
+      "sheath rot"
+    ]
+  },
+  "stem_rot": {
+    "file": "extra/stem_rot.md",
+    "aliases": [
+      "কাণ্ড পচা",
+      "কান্ড পচা",
+      "stem rot"
+    ]
+  },
+  "ufra": {
+    "file": "extra/ufra.md",
+    "aliases": [
+      "উফরা",
+      "ডাকপোড়া",
+      "ufra"
+    ]
+  },
+  "rice_grassy_stunt": {
+    "file": "extra/rice_grassy_stunt.md",
+    "aliases": [
+      "ঘেসো রোগ",
+      "grassy stunt"
+    ]
+  },
+  "rice_ragged_stunt": {
+    "file": "extra/rice_ragged_stunt.md",
+    "aliases": [
+      "ছেঁড়া পাতা",
+      "ragged stunt"
+    ]
+  },
+  "yellow_nutrient_deficiency": {
+    "file": "extra/yellow_nutrient_deficiency.md",
+    "aliases": [
+      "পুষ্টির অভাব",
+      "nutrient deficiency"
+    ]
+  }
+}

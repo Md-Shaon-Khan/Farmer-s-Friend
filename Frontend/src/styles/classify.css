@@ -6,38 +6,43 @@
 }
 
 .supported {
-  margin-top: 22px;
-  padding: 18px 22px;
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  font-size: 0.88rem;
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.85rem;
 }
 
 .supported strong {
-  display: block;
-  margin-bottom: 10px;
+  flex: 0 0 auto;
+  margin: 0;
+  font-weight: 500;
+  color: var(--mut);
 }
 
 .supported ul {
+  flex: 1 1 auto;
   list-style: none;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .supported li {
-  background: #fff;
+  background: transparent;
   border: 1px solid var(--line);
   border-radius: 99px;
-  padding: 5px 14px;
+  padding: 3px 11px;
+  font-size: 0.8rem;
   color: var(--mut);
 }
 
 .supported p {
-  margin: 12px 0 0;
-  font-size: 0.8rem;
+  flex: 0 0 100%;
+  margin: 2px 0 0;
+  font-size: 0.78rem;
   color: #960016;
 }
 
@@ -45,8 +50,8 @@
 /* Upload and result layout */
 .cgrid {
   display: grid;
-  grid-template-columns: 420px 1fr;
-  gap: 20px;
+  grid-template-columns: 400px minmax(0, 1fr);
+  gap: 24px;
   align-items: start;
 }
 
@@ -56,14 +61,14 @@
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 36px;
-  padding: 28px;
+  padding: 24px;
 }
 
 .rcard {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 36px;
-  padding: 32px;
+  padding: 28px 32px;
   min-height: 340px;
 }
 
@@ -72,7 +77,7 @@
 .dropzone {
   display: grid;
   place-items: center;
-  min-height: 260px;
+  min-height: 220px;
   border: 1.5px dashed #bcc8bd;
   border-radius: 26px;
   background: #fff;

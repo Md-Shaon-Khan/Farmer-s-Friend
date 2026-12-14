@@ -6,11 +6,14 @@ import UploadCard from '../components/classify/UploadCard.jsx';
 import ResultPlaceholder from '../components/classify/ResultPlaceholder.jsx';
 import ResultCard from '../components/classify/ResultCard.jsx';
 import FeedbackBox from '../components/classify/FeedbackBox.jsx';
+import ChatBox from '../components/chat/ChatBox.jsx';
 import Reveal from '../components/common/Reveal.jsx';
 
 export default function ClassifyPage() {
   const c = useClassifier();
   usePasteImage({ onImage: c.selectFile, onError: c.setError });
+
+  const done = c.phase === 'done' && c.result;
 
   return (
     <>
@@ -36,18 +39,25 @@ export default function ClassifyPage() {
           onReset={c.reset}
         />
 
-        <section className="rcard" aria-live="polite">
-          {c.phase === 'done' && c.result ? (
-            <>
-              <ResultCard data={c.result} />
-              {c.result.prediction_id && (
-                <FeedbackBox key={c.result.prediction_id} predictionId={c.result.prediction_id} />
-              )}
-            </>
-          ) : (
-            <ResultPlaceholder analyzing={c.phase === 'analyzing'} />
-          )}
-        </section>
+        <div className="rcol">
+          <section className="rcard" aria-live="polite">
+            {done ? (
+              <>
+                <ResultCard data={c.result} />
+                {c.result.prediction_id && (
+                  <FeedbackBox key={c.result.prediction_id} predictionId={c.result.prediction_id} />
+                )}
+              </>
+            ) : (
+              <ResultPlaceholder analyzing={c.phase === 'analyzing'} />
+            )}
+          </section>
+
+          <ChatBox
+            label={done ? c.result.final?.key ?? null : null}
+            labelName={done ? c.result.final?.label ?? '' : ''}
+          />
+        </div>
       </div>
     </>
   );

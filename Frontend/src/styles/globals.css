@@ -327,9 +327,9 @@ h3 {
   position: fixed;
   left: 0;
   top: 0;
-  width: 110px;
-  height: 110px;
-  margin: -55px 0 0 -55px;
+  width: 45px;
+  height: 45px;
+  margin: -22px 0 0 -22px;
   border-radius: 50%;
   pointer-events: none;
   z-index: 200;

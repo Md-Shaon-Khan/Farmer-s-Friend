@@ -7,7 +7,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 import config
-from routers import feedback, predict
+from routers import chat, feedback, predict
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -35,6 +35,7 @@ def health():
 
 app.include_router(predict.router, prefix="/api")
 app.include_router(feedback.router, prefix="/api")
+app.include_router(chat.router, prefix="/api")
 
 
 # Serve the React production build when available.

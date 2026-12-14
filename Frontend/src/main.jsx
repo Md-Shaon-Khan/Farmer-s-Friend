@@ -9,6 +9,7 @@ import './styles/layout.css';
 import './styles/home.css';
 import './styles/disease.css';
 import './styles/classify.css';
+import './styles/chat.css';
 import "./cursor-glow.js";
 import "./hero-words.js";
 
